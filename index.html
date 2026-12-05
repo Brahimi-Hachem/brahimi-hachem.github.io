@@ -4,71 +4,72 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hachem Brahimi - Data Scientist</title>
-<meta name="description" content="Portfolio of Hachem Brahimi, data scientist: forecasting, evaluated ML pipelines and risk analytics.">
+<meta name="description" content="Portfolio of Hachem Brahimi, data scientist: forecasting, evaluated ML pipelines and LLM tooling.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero"><div class="wrap">
+<nav class="top" aria-label="Sections"><div class="wrap"><a class="brand" href="#top">HB</a><span><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a></span></div></nav>
+<header class="hero" id="top"><div class="wrap">
 <p class="eyebrow">Open to remote work</p>
 <h1>Hachem Brahimi</h1>
 <p class="role">Data Scientist &middot; Data Analyst &middot; ML Engineer</p>
-<p class="lead">I build forecasting models, evaluated ML pipelines and risk dashboards. At Societe Generale Algerie, my Power BI dashboards were used daily by 20+ risk analysts.</p>
-<nav class="btns" aria-label="Links">
+<p class="lead">I build forecasting models, evaluated ML pipelines and local LLM tools, and I report what the numbers really show.</p>
+<div class="btns">
 <a class="btn p" href="cv.pdf">CV (PDF)</a>
 <a class="btn" href="https://github.com/Brahimi-Hachem">GitHub</a>
 <a class="btn" href="https://www.linkedin.com/in/hachembrahimi/">LinkedIn</a>
 <a class="btn" href="mailto:brahimihachem08@gmail.com">Email</a>
-</nav>
+</div>
 </div></header>
 <main>
 <section id="projects"><div class="wrap">
-<h2>Projects</h2>
-<p class="sec-sub">Every result below comes from the repository README, including the ones that did not go my way.</p>
+<h2 class="rv">Projects</h2>
+<p class="sec-sub rv">Every result below comes from the repository README, including the ones that did not go my way.</p>
 <div class="grid">
-<article class="card">
-<div><div class="metric">0.502 degC</div><div class="metric-l">1-hour temperature MAE, unseen cities</div></div>
+<article class="card rv">
+<div><div class="metric"><span data-n="0.502" data-d="3">0.502</span> °C</div><div class="metric-l">1-hour temperature MAE, unseen cities</div></div>
 <h3>weather-spatiotemporal-forecast</h3>
-<p>Hourly temperature and rain forecasts for Algerian cities the model never saw. Beats persistence on 1-hour temperature (0.728 degC); does not beat it at 24 hours, and the README reports that.</p>
+<p>Hourly temperature and rain forecasts for Algerian cities the model never saw. Beats persistence on 1-hour temperature (0.728 °C); does not beat it at 24 hours, and the README reports that.</p>
 <ul class="tags" aria-label="Stack"><li>PyTorch</li><li>LightGBM</li><li>pandas</li><li>NASA POWER</li></ul>
 <a class="repo" href="https://github.com/Brahimi-Hachem/weather-spatiotemporal-forecast">View repository &rarr;</a>
 </article>
-<article class="card">
-<div><div class="metric">0.800</div><div class="metric-l">test PR-AUC on 75 frauds (95% CI 0.690 to 0.868)</div></div>
+<article class="card rv">
+<div><div class="metric"><span data-n="0.800" data-d="3">0.800</span></div><div class="metric-l">test PR-AUC on 75 frauds (95% CI 0.690 to 0.868)</div></div>
 <h3>fraud-detection-cost-threshold</h3>
 <p>Imbalanced fraud classifier where the alert threshold comes from a business cost matrix instead of 0.5. On this test set the cost-based threshold saves nothing over 0.5, and the repo states it.</p>
 <ul class="tags" aria-label="Stack"><li>LightGBM</li><li>scikit-learn</li><li>pandas</li><li>SHAP</li></ul>
 <a class="repo" href="https://github.com/Brahimi-Hachem/fraud-detection-cost-threshold">View repository &rarr;</a>
 </article>
-<article class="card">
-<div><div class="metric">327 MW</div><div class="metric-l">LightGBM MAE vs 388 seasonal naive, 500 SARIMA</div></div>
+<article class="card rv">
+<div><div class="metric"><span data-n="327" data-d="0">327</span> MW</div><div class="metric-l">LightGBM MAE vs 388 seasonal naive, 500 SARIMA</div></div>
 <h3>energy-demand-forecasting</h3>
 <p>Day-ahead hourly demand on the Belgian grid, compared over a 4-fold rolling backtest. LightGBM wins 4 of 4 folds against SARIMA and 3 of 4 against seasonal naive.</p>
 <ul class="tags" aria-label="Stack"><li>LightGBM</li><li>statsmodels</li><li>pandas</li></ul>
 <a class="repo" href="https://github.com/Brahimi-Hachem/energy-demand-forecasting">View repository &rarr;</a>
 </article>
-<article class="card">
-<div><div class="metric">0.944</div><div class="metric-l">retrieval hit@5 on a 60-question golden set</div></div>
+<article class="card rv">
+<div><div class="metric"><span data-n="0.944" data-d="3">0.944</span></div><div class="metric-l">retrieval hit@5 on a 60-question golden set</div></div>
 <h3>rag-local-docs-ollama</h3>
 <p>Local question answering over 34 Kubernetes doc pages. The evaluation came first: retrieval, groundedness (0.964) and how far an LLM judge can be trusted.</p>
 <ul class="tags" aria-label="Stack"><li>Ollama</li><li>bge-m3</li><li>NumPy</li><li>DeepEval</li></ul>
 <a class="repo" href="https://github.com/Brahimi-Hachem/rag-local-docs-ollama">View repository &rarr;</a>
 </article>
-<article class="card">
-<div><div class="metric">0.932</div><div class="metric-l">macro-F1, XLM-RoBERTa vs 0.924 for TF-IDF baseline</div></div>
+<article class="card rv">
+<div><div class="metric"><span data-n="0.932" data-d="3">0.932</span></div><div class="metric-l">macro-F1, XLM-RoBERTa vs 0.924 for TF-IDF baseline</div></div>
 <h3>arabic-english-text-classification-hf</h3>
 <p>Sentiment on Arabic tweets. The transformer gain is small (+0.008, interval barely above zero), so the repo weighs it against a baseline that trains in seconds.</p>
 <ul class="tags" aria-label="Stack"><li>PyTorch</li><li>Transformers</li><li>scikit-learn</li></ul>
 <a class="repo" href="https://github.com/Brahimi-Hachem/arabic-english-text-classification-hf">View repository &rarr;</a>
 </article>
-<article class="card">
-<div><div class="metric">16 tests</div><div class="metric-l">mocked Ollama, Docker image built in CI</div></div>
+<article class="card rv">
+<div><div class="metric"><span data-n="16" data-d="0">16</span> tests</div><div class="metric-l">mocked Ollama, Docker image built in CI</div></div>
 <h3>llm-inference-gateway</h3>
 <p>FastAPI gateway in front of a local Ollama server: model nicknames, API keys, rate limiting, SSE streaming, JSON logs and clear 502/503/504 errors.</p>
 <ul class="tags" aria-label="Stack"><li>FastAPI</li><li>httpx</li><li>Docker</li><li>pytest</li></ul>
 <a class="repo" href="https://github.com/Brahimi-Hachem/llm-inference-gateway">View repository &rarr;</a>
 </article>
-<article class="card">
-<div><div class="metric">0.512</div><div class="metric-l">PR-AUC on a time split (v1, work in progress)</div></div>
+<article class="card rv">
+<div><div class="metric"><span data-n="0.512" data-d="3">0.512</span></div><div class="metric-l">PR-AUC on a time split (v1, work in progress)</div></div>
 <h3>ml-model-serving-mlops</h3>
 <p>A fraud model tracked in MLflow, served by FastAPI in Docker, tested and built by GitHub Actions. Not deployed; drift monitoring is listed as the next step.</p>
 <ul class="tags" aria-label="Stack"><li>MLflow</li><li>FastAPI</li><li>Docker</li><li>scikit-learn</li></ul>
@@ -76,17 +77,48 @@
 </article>
 </div>
 </div></section>
+<section id="experience"><div class="wrap">
+<h2 class="rv">Experience</h2>
+<ol class="tl"><li class="rv"><span class="when">2022 – 2025</span><div><h3>Master + State Engineer, Statistics and Data Science</h3><p class="org">ENSSEA, École Nationale Supérieure de Statistique et d'Économie Appliquée, Koléa</p><p>Master's thesis mark 17/20.</p></div></li><li class="rv"><span class="when">Nov 2024</span><div><h3>Hack4Future, 1st place</h3><p class="org">Hackathon</p><p>Won among 6 teams as the team's data scientist.</p></div></li></ol>
+</div></section>
+<section id="skills"><div class="wrap">
+<h2 class="rv">Skills</h2>
+<div class="sks"><div class="sk rv"><h3>Tools &amp; libraries</h3><ul class="tags"><li>Python</li><li>R</li><li>SQL (SQL Server)</li><li>Power BI</li><li>Excel</li><li>Git/GitHub</li><li>Docker</li><li>FastAPI</li><li>Flask</li><li>n8n</li><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>statsmodels</li><li>PyTorch</li><li>TensorFlow/Keras</li><li>XGBoost</li><li>LightGBM</li><li>Matplotlib</li><li>Seaborn</li><li>Plotly</li></ul></div><div class="sk rv"><h3>Methods</h3><ul class="tags"><li>Time series forecasting</li><li>Regression</li><li>Classification</li><li>Clustering</li><li>Hypothesis testing</li></ul></div><div class="sk rv"><h3>Familiar with</h3><ul class="tags"><li>Econometrics</li><li>NLP</li><li>Computer vision</li></ul></div></div>
+</div></section>
 <section id="about"><div class="wrap">
-<h2>About</h2>
-<div class="about">
-<p>I hold a Master's and a State Engineer degree in statistics and data science from ENSSEA. From 2025 to 2026 I worked in the risk department of Societe Generale Algerie, where I built Power BI dashboards, automated control checks that save about a week per reporting cycle, and a daily pipeline that tracks unpaid installments.</p>
-<p>My projects follow one rule: compare against a simple baseline and report what the numbers really show. I am based in Biskra, Algeria, and I am looking for remote data analyst, data scientist or ML engineer roles, full-time, part-time or contract.</p>
-</div>
+<h2 class="rv">About</h2>
+<p class="bio rv">I trained as a statistics and data-science engineer at ENSSEA, where my master's thesis (mark 17/20) was a spatiotemporal Transformer forecasting temperature and rain at 48 locations across Algeria. Since then I have been building ML and LLM projects locally, each one evaluated against a simple baseline and reported as the numbers come out, including when they go against me. Next, I want a remote role as a data scientist, data analyst or ML engineer, turning data into decisions that people actually use.</p>
+<p class="loc rv">Based in Biskra, Algeria. Remote, full-time, part-time or contract.</p>
 </div></section>
 </main>
 <footer><div class="wrap">
 <span>Hachem Brahimi, Biskra, Algeria</span>
 <span><a href="mailto:brahimihachem08@gmail.com">brahimihachem08@gmail.com</a></span>
 </div></footer>
+<script>
+(function(){
+var els=document.querySelectorAll('.rv');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
+document.documentElement.classList.add('js');
+function count(n){
+var to=+n.dataset.n,dp=+n.dataset.d,t0=performance.now();
+(function f(t){
+var p=Math.min((t-t0)/600,1);
+n.textContent=p<1?(to*(1-Math.pow(1-p,3))).toFixed(dp):to.toFixed(dp);
+if(p<1)requestAnimationFrame(f);
+})(t0);
+}
+var io=new IntersectionObserver(function(es){
+es.forEach(function(e){
+if(!e.isIntersecting)return;
+io.unobserve(e.target);
+e.target.classList.add('in');
+var n=e.target.querySelector('[data-n]');
+if(n)count(n);
+});
+},{threshold:.12});
+els.forEach(function(el){io.observe(el)});
+})();
+</script>
 </body>
 </html>
