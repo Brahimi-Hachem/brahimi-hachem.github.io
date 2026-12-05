@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hachem Brahimi - Data Scientist</title>
+<meta name="description" content="Portfolio of Hachem Brahimi, data scientist: forecasting, evaluated ML pipelines and risk analytics.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<p class="eyebrow">Open to remote work</p>
+<h1>Hachem Brahimi</h1>
+<p class="role">Data Scientist &middot; Data Analyst &middot; ML Engineer</p>
+<p class="lead">I build forecasting models, evaluated ML pipelines and risk dashboards. At Societe Generale Algerie, my Power BI dashboards were used daily by 20+ risk analysts.</p>
+<nav class="btns" aria-label="Links">
+<a class="btn p" href="cv.pdf">CV (PDF)</a>
+<a class="btn" href="https://github.com/Brahimi-Hachem">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/hachembrahimi/">LinkedIn</a>
+<a class="btn" href="mailto:brahimihachem08@gmail.com">Email</a>
+</nav>
+</div></header>
+<main>
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<p class="sec-sub">Every result below comes from the repository README, including the ones that did not go my way.</p>
+<div class="grid">
+<article class="card">
+<div><div class="metric">0.502 degC</div><div class="metric-l">1-hour temperature MAE, unseen cities</div></div>
+<h3>weather-spatiotemporal-forecast</h3>
+<p>Hourly temperature and rain forecasts for Algerian cities the model never saw. Beats persistence on 1-hour temperature (0.728 degC); does not beat it at 24 hours, and the README reports that.</p>
+<ul class="tags" aria-label="Stack"><li>PyTorch</li><li>LightGBM</li><li>pandas</li><li>NASA POWER</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/weather-spatiotemporal-forecast">View repository &rarr;</a>
+</article>
+<article class="card">
+<div><div class="metric">0.800</div><div class="metric-l">test PR-AUC on 75 frauds (95% CI 0.690 to 0.868)</div></div>
+<h3>fraud-detection-cost-threshold</h3>
+<p>Imbalanced fraud classifier where the alert threshold comes from a business cost matrix instead of 0.5. On this test set the cost-based threshold saves nothing over 0.5, and the repo states it.</p>
+<ul class="tags" aria-label="Stack"><li>LightGBM</li><li>scikit-learn</li><li>pandas</li><li>SHAP</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/fraud-detection-cost-threshold">View repository &rarr;</a>
+</article>
+<article class="card">
+<div><div class="metric">327 MW</div><div class="metric-l">LightGBM MAE vs 388 seasonal naive, 500 SARIMA</div></div>
+<h3>energy-demand-forecasting</h3>
+<p>Day-ahead hourly demand on the Belgian grid, compared over a 4-fold rolling backtest. LightGBM wins 4 of 4 folds against SARIMA and 3 of 4 against seasonal naive.</p>
+<ul class="tags" aria-label="Stack"><li>LightGBM</li><li>statsmodels</li><li>pandas</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/energy-demand-forecasting">View repository &rarr;</a>
+</article>
+<article class="card">
+<div><div class="metric">0.944</div><div class="metric-l">retrieval hit@5 on a 60-question golden set</div></div>
+<h3>rag-local-docs-ollama</h3>
+<p>Local question answering over 34 Kubernetes doc pages. The evaluation came first: retrieval, groundedness (0.964) and how far an LLM judge can be trusted.</p>
+<ul class="tags" aria-label="Stack"><li>Ollama</li><li>bge-m3</li><li>NumPy</li><li>DeepEval</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/rag-local-docs-ollama">View repository &rarr;</a>
+</article>
+<article class="card">
+<div><div class="metric">0.932</div><div class="metric-l">macro-F1, XLM-RoBERTa vs 0.924 for TF-IDF baseline</div></div>
+<h3>arabic-english-text-classification-hf</h3>
+<p>Sentiment on Arabic tweets. The transformer gain is small (+0.008, interval barely above zero), so the repo weighs it against a baseline that trains in seconds.</p>
+<ul class="tags" aria-label="Stack"><li>PyTorch</li><li>Transformers</li><li>scikit-learn</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/arabic-english-text-classification-hf">View repository &rarr;</a>
+</article>
+<article class="card">
+<div><div class="metric">16 tests</div><div class="metric-l">mocked Ollama, Docker image built in CI</div></div>
+<h3>llm-inference-gateway</h3>
+<p>FastAPI gateway in front of a local Ollama server: model nicknames, API keys, rate limiting, SSE streaming, JSON logs and clear 502/503/504 errors.</p>
+<ul class="tags" aria-label="Stack"><li>FastAPI</li><li>httpx</li><li>Docker</li><li>pytest</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/llm-inference-gateway">View repository &rarr;</a>
+</article>
+<article class="card">
+<div><div class="metric">0.512</div><div class="metric-l">PR-AUC on a time split (v1, work in progress)</div></div>
+<h3>ml-model-serving-mlops</h3>
+<p>A fraud model tracked in MLflow, served by FastAPI in Docker, tested and built by GitHub Actions. Not deployed; drift monitoring is listed as the next step.</p>
+<ul class="tags" aria-label="Stack"><li>MLflow</li><li>FastAPI</li><li>Docker</li><li>scikit-learn</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/ml-model-serving-mlops">View repository &rarr;</a>
+</article>
+</div>
+</div></section>
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<div class="about">
+<p>I hold a Master's and a State Engineer degree in statistics and data science from ENSSEA. From 2025 to 2026 I worked in the risk department of Societe Generale Algerie, where I built Power BI dashboards, automated control checks that save about a week per reporting cycle, and a daily pipeline that tracks unpaid installments.</p>
+<p>My projects follow one rule: compare against a simple baseline and report what the numbers really show. I am based in Biskra, Algeria, and I am looking for remote data analyst, data scientist or ML engineer roles, full-time, part-time or contract.</p>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<span>Hachem Brahimi, Biskra, Algeria</span>
+<span><a href="mailto:brahimihachem08@gmail.com">brahimihachem08@gmail.com</a></span>
+</div></footer>
+</body>
+</html>
