@@ -3,17 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hachem Brahimi - Data Scientist</title>
-<meta name="description" content="Portfolio of Hachem Brahimi, data scientist: forecasting, evaluated ML pipelines and LLM tooling.">
+<title>Hachem Brahimi - ML / MLOps Engineer</title>
+<meta name="description" content="Portfolio of Hachem Brahimi, ML / MLOps engineer: forecasting, evaluated ML pipelines and LLM tooling.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="top" aria-label="Sections"><div class="wrap"><a class="brand" href="#top">HB</a><span><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a></span></div></nav>
+<nav class="top" aria-label="Sections"><div class="wrap"><a class="brand" href="#top">HB</a><span><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a></span></div></nav>
 <header class="hero" id="top"><div class="wrap">
-<p class="eyebrow">Open to remote work</p>
 <h1>Hachem Brahimi</h1>
-<p class="role">Data Scientist &middot; Data Analyst &middot; ML Engineer</p>
-<p class="lead">I build forecasting models, evaluated ML pipelines and local LLM tools. I report the results as they are, including the weak ones.</p>
+<p class="role">ML / MLOps Engineer</p>
+<p class="lead">Trained in statistics and data science at ENSSEA.<br>Every model faces a simple baseline first, and I report the result with its limits.</p>
 <div class="btns">
 <a class="btn p" href="cv.pdf">CV (PDF)</a>
 <a class="btn" href="https://github.com/Brahimi-Hachem">GitHub</a>
@@ -29,7 +28,7 @@
 <article class="card rv">
 <div><div class="metric"><span data-n="0.502" data-d="3">0.502</span> °C</div><div class="metric-l">1-hour temperature MAE, unseen cities</div></div>
 <h3>weather-spatiotemporal-forecast</h3>
-<p>Hourly temperature and rain forecasts for Algerian cities the model never saw. Beats persistence on 1-hour temperature (0.728 °C); does not beat it at 24 hours, and the README reports that.</p>
+<p>Hourly temperature and rain forecasts for Algerian cities the model never saw. Beats persistence on 1-hour temperature (0.728 °C); does not beat it at 24 hours. Public rebuild of my thesis at 12 locations.</p>
 <ul class="tags" aria-label="Stack"><li>PyTorch</li><li>LightGBM</li><li>pandas</li><li>NASA POWER</li></ul>
 <a class="repo" href="https://github.com/Brahimi-Hachem/weather-spatiotemporal-forecast">View repository &rarr;</a>
 </article>
@@ -78,14 +77,14 @@
 <article class="card rv">
 <div><div class="metric"><span data-n="91.7" data-d="1">91.7</span> vs 54.6 tok/s</div><div class="metric-l">generation speed, gpt-oss:20b vs qwen3:14b; quality a tie at n = 60</div></div>
 <h3>llm-eval-harness</h3>
-<p>Eval harness for local LLMs with bootstrap CIs and a CI regression gate. Quality was a tie at n = 60; the judge was checked against reference labels by Claude, not human labels (Cohen's kappa 0.71, CI 0.00 to 1.00).</p>
+<p>Eval harness for local LLMs with bootstrap CIs and a CI regression gate. Quality was a tie at n = 60; the judge was checked against AI-generated reference labels, not human labels (Cohen's kappa 0.71, CI 0.00 to 1.00).</p>
 <ul class="tags" aria-label="Stack"><li>Python</li><li>Ollama</li><li>pytest</li><li>GitHub Actions</li></ul>
 <a class="repo" href="https://github.com/Brahimi-Hachem/llm-eval-harness">View repository &rarr;</a>
 </article>
 <article class="card rv">
 <div><div class="metric">+<span data-n="0.77" data-d="2">0.77</span> pp</div><div class="metric-l">conversion lift, 95% CI +0.60 to +0.94</div></div>
 <h3>ab-test-analysis-r</h3>
-<p>A/B test analysed in R with power and Holm adjustment. The sample-ratio check found a 96.0% / 4.0% split instead of the 50/50 the test assumed. The planned split is not documented, so the result needs confirming first.</p>
+<p>A/B test analysed in R with power and Holm adjustment. The sample-ratio check found a 96/4 split between the groups. The planned split is not documented, so the lift needs confirming first.</p>
 <ul class="tags" aria-label="Stack"><li>R</li><li>renv</li><li>testthat</li><li>ggplot2</li></ul>
 <a class="repo" href="https://github.com/Brahimi-Hachem/ab-test-analysis-r">View repository &rarr;</a>
 </article>
@@ -95,14 +94,10 @@
 <h2 class="rv">Experience</h2>
 <ol class="tl"><li class="rv"><span class="when">Jun 2025 – Jul 2026</span><div><h3>Data Scientist</h3><p class="org">Direction des Risques (Risk Department), Société Générale Algérie</p><p>Power BI risk dashboards used daily by 20+ retail and corporate analysts. Automated monthly and quarterly control checks, saving about 1 week per reporting cycle.</p></div></li><li class="rv"><span class="when">Feb – Jun 2025</span><div><h3>Data Science Intern</h3><p class="org">Risk Department, Société Générale Algérie</p><p>Joined after winning the Hack4Future hackathon; dashboard updates and modelling.</p></div></li><li class="rv"><span class="when">2022 – 2025</span><div><h3>Master + State Engineer, Statistics and Data Science</h3><p class="org">ENSSEA, École Nationale Supérieure de Statistique et d'Économie Appliquée, Koléa</p><p>Master's thesis mark 17/20.</p></div></li><li class="rv"><span class="when">Nov 2024</span><div><h3>Hack4Future, 1st place</h3><p class="org">Hackathon</p><p>Won among 6 teams as the team's data scientist.</p></div></li></ol>
 </div></section>
-<section id="skills"><div class="wrap">
-<h2 class="rv">Skills</h2>
-<div class="sks"><div class="sk rv"><h3>Tools &amp; libraries</h3><ul class="tags"><li>Python</li><li>R</li><li>SQL (SQL Server)</li><li>Power BI</li><li>Excel</li><li>Git/GitHub</li><li>Docker</li><li>FastAPI</li><li>Flask</li><li>n8n</li><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>statsmodels</li><li>PyTorch</li><li>TensorFlow/Keras</li><li>XGBoost</li><li>LightGBM</li><li>Matplotlib</li><li>Seaborn</li><li>Plotly</li></ul></div><div class="sk rv"><h3>Methods</h3><ul class="tags"><li>Time series forecasting</li><li>Regression</li><li>Classification</li><li>Clustering</li><li>Hypothesis testing</li></ul></div><div class="sk rv"><h3>Familiar with</h3><ul class="tags"><li>Econometrics</li><li>NLP</li><li>Computer vision</li></ul></div></div>
-</div></section>
 <section id="about"><div class="wrap">
 <h2 class="rv">About</h2>
-<p class="bio rv">I hold a statistics and data-science engineering degree from ENSSEA, where my master's thesis (mark 17/20) was a spatiotemporal Transformer forecasting temperature and rain at 48 locations across Algeria. Since then I have been building ML and LLM projects locally, each one compared against a simple baseline and reported as the numbers come out, including when they do not favour the model. I am looking for a remote role as a data scientist, data analyst or ML engineer.</p>
-<p class="loc rv">Based in Biskra, Algeria. Remote, full-time, part-time or contract.</p>
+<p class="bio rv">I hold a statistics and data-science engineering degree from ENSSEA, where my master's thesis (mark 17/20) was a spatiotemporal Transformer forecasting temperature and rain at 48 locations across Algeria (thesis report; public rebuild at 12 locations). Since then I have been building ML and LLM projects locally, each one compared against a simple baseline and reported as the numbers come out.</p>
+<p class="loc rv">Based in Biskra, Algeria.</p>
 </div></section>
 </main>
 <footer><div class="wrap">
