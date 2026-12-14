@@ -8,11 +8,10 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="top" aria-label="Sections"><div class="wrap"><a class="brand" href="#top">HB</a><span><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a></span></div></nav>
+<nav class="top" aria-label="Sections"><div class="wrap"><a class="brand" href="#top">HB</a><span><a href="#summary">Summary</a><a href="#experience">Experience</a><a href="#projects">Projects</a></span></div></nav>
 <header class="hero" id="top"><div class="wrap">
 <h1>Hachem Brahimi</h1>
-<p class="role">ML / MLOps Engineer</p>
-<p class="lead">Trained in statistics and data science at ENSSEA.<br>Every model faces a simple baseline first, and I report the result with its limits.</p>
+<p class="role">AI/ML Engineer · Data Science · MLOps</p>
 <div class="btns">
 <a class="btn p" href="cv.pdf">CV (PDF)</a>
 <a class="btn" href="https://github.com/Brahimi-Hachem">GitHub</a>
@@ -21,83 +20,121 @@
 </div>
 </div></header>
 <main>
-<section id="projects"><div class="wrap">
-<h2 class="rv">Projects</h2>
-<p class="sec-sub rv">Each result below comes from the repository README, including the weak ones.</p>
-<div class="grid">
-<article class="card rv">
-<div><div class="metric"><span data-n="0.502" data-d="3">0.502</span> °C</div><div class="metric-l">1-hour temperature MAE, unseen cities</div></div>
-<h3>weather-spatiotemporal-forecast</h3>
-<p>Hourly temperature and rain forecasts for Algerian cities the model never saw. Beats persistence on 1-hour temperature (0.728 °C); does not beat it at 24 hours. Public rebuild of my thesis at 12 locations.</p>
-<ul class="tags" aria-label="Stack"><li>PyTorch</li><li>LightGBM</li><li>pandas</li><li>NASA POWER</li></ul>
-<a class="repo" href="https://github.com/Brahimi-Hachem/weather-spatiotemporal-forecast">View repository &rarr;</a>
-</article>
-<article class="card rv">
-<div><div class="metric"><span data-n="0.800" data-d="3">0.800</span></div><div class="metric-l">test PR-AUC on 75 frauds (95% CI 0.690 to 0.868)</div></div>
-<h3>fraud-detection-cost-threshold</h3>
-<p>Imbalanced fraud classifier where the alert threshold comes from a business cost matrix instead of 0.5. On this test set the cost-based threshold saves nothing over 0.5, and the repo states it.</p>
-<ul class="tags" aria-label="Stack"><li>LightGBM</li><li>scikit-learn</li><li>pandas</li><li>SHAP</li></ul>
-<a class="repo" href="https://github.com/Brahimi-Hachem/fraud-detection-cost-threshold">View repository &rarr;</a>
-</article>
-<article class="card rv">
-<div><div class="metric"><span data-n="327" data-d="0">327</span> MW</div><div class="metric-l">LightGBM MAE vs 388 seasonal naive, 500 SARIMA</div></div>
-<h3>energy-demand-forecasting</h3>
-<p>Day-ahead hourly demand on the Belgian grid, compared over a 4-fold rolling backtest. LightGBM wins 4 of 4 folds against SARIMA and 3 of 4 against seasonal naive.</p>
-<ul class="tags" aria-label="Stack"><li>LightGBM</li><li>statsmodels</li><li>pandas</li></ul>
-<a class="repo" href="https://github.com/Brahimi-Hachem/energy-demand-forecasting">View repository &rarr;</a>
-</article>
-<article class="card rv">
-<div><div class="metric"><span data-n="0.944" data-d="3">0.944</span></div><div class="metric-l">retrieval hit@5 on a 60-question golden set</div></div>
-<h3>rag-local-docs-ollama</h3>
-<p>Local question answering over 34 Kubernetes doc pages. The evaluation came first: retrieval, groundedness (0.964) and how far an LLM judge can be trusted.</p>
-<ul class="tags" aria-label="Stack"><li>Ollama</li><li>bge-m3</li><li>NumPy</li><li>DeepEval</li></ul>
-<a class="repo" href="https://github.com/Brahimi-Hachem/rag-local-docs-ollama">View repository &rarr;</a>
-</article>
-<article class="card rv">
-<div><div class="metric"><span data-n="0.932" data-d="3">0.932</span></div><div class="metric-l">macro-F1, XLM-RoBERTa vs 0.924 for TF-IDF baseline</div></div>
-<h3>arabic-english-text-classification-hf</h3>
-<p>Sentiment on Arabic tweets. The transformer gain is small (+0.008, interval barely above zero), so the repo weighs it against a baseline that trains in seconds.</p>
-<ul class="tags" aria-label="Stack"><li>PyTorch</li><li>Transformers</li><li>scikit-learn</li></ul>
-<a class="repo" href="https://github.com/Brahimi-Hachem/arabic-english-text-classification-hf">View repository &rarr;</a>
-</article>
-<article class="card rv">
-<div><div class="metric"><span data-n="16" data-d="0">16</span> tests</div><div class="metric-l">mocked Ollama, Docker image built in CI</div></div>
-<h3>llm-inference-gateway</h3>
-<p>FastAPI gateway in front of a local Ollama server: model nicknames, API keys, rate limiting, SSE streaming, JSON logs and clear 502/503/504 errors.</p>
-<ul class="tags" aria-label="Stack"><li>FastAPI</li><li>httpx</li><li>Docker</li><li>pytest</li></ul>
-<a class="repo" href="https://github.com/Brahimi-Hachem/llm-inference-gateway">View repository &rarr;</a>
-</article>
-<article class="card rv">
-<div><div class="metric"><span data-n="0.512" data-d="3">0.512</span></div><div class="metric-l">PR-AUC on a time split (v1, work in progress)</div></div>
-<h3>ml-model-serving-mlops</h3>
-<p>A fraud model tracked in MLflow, served by FastAPI in Docker, tested and built by GitHub Actions. Not deployed; drift monitoring is listed as the next step.</p>
-<ul class="tags" aria-label="Stack"><li>MLflow</li><li>FastAPI</li><li>Docker</li><li>scikit-learn</li></ul>
-<a class="repo" href="https://github.com/Brahimi-Hachem/ml-model-serving-mlops">View repository &rarr;</a>
-</article>
-<article class="card rv">
-<div><div class="metric"><span data-n="91.7" data-d="1">91.7</span> vs 54.6 tok/s</div><div class="metric-l">generation speed, gpt-oss:20b vs qwen3:14b; quality a tie at n = 60</div></div>
-<h3>llm-eval-harness</h3>
-<p>Eval harness for local LLMs with bootstrap CIs and a CI regression gate. Quality was a tie at n = 60; the judge was checked against AI-generated reference labels, not human labels (Cohen's kappa 0.71, CI 0.00 to 1.00).</p>
-<ul class="tags" aria-label="Stack"><li>Python</li><li>Ollama</li><li>pytest</li><li>GitHub Actions</li></ul>
-<a class="repo" href="https://github.com/Brahimi-Hachem/llm-eval-harness">View repository &rarr;</a>
-</article>
-<article class="card rv">
-<div><div class="metric">+<span data-n="0.77" data-d="2">0.77</span> pp</div><div class="metric-l">conversion lift, 95% CI +0.60 to +0.94</div></div>
-<h3>ab-test-analysis-r</h3>
-<p>A/B test analysed in R with power and Holm adjustment. The sample-ratio check found a 96/4 split between the groups. The planned split is not documented, so the lift needs confirming first.</p>
-<ul class="tags" aria-label="Stack"><li>R</li><li>renv</li><li>testthat</li><li>ggplot2</li></ul>
-<a class="repo" href="https://github.com/Brahimi-Hachem/ab-test-analysis-r">View repository &rarr;</a>
-</article>
+<section id="summary"><div class="wrap">
+<h2 class="rv">Summary</h2>
+<div class="sum rv">
+<p class="hey"><strong>Hey, I'm Hachem 👋</strong></p>
+<p class="lead">I'm a Statistics &amp; Data Science State Engineer from ENSSEA, Algeria, working at the intersection of Machine Learning, AI Engineering, and MLOps.</p>
+<p>I enjoy taking ideas beyond notebooks: building models, designing evaluation pipelines, experimenting with local LLMs, and turning prototypes into systems that can actually be used.</p>
+<p>My approach to engineering is simple: measure before claiming, establish a baseline before adding complexity, and be honest about what doesn't work.</p>
+<p class="label">What I build:</p>
+<ul class="build">
+<li><strong>Machine Learning:</strong> Forecasting, statistical modeling, classification, and model evaluation.</li>
+<li><strong>AI Engineering:</strong> Local LLMs, RAG systems, inference APIs, and evaluation frameworks.</li>
+<li><strong>MLOps:</strong> Experiment tracking, model versioning, reproducible pipelines, testing, and containerization.</li>
+</ul>
+<p>My academic background includes a Master's thesis on spatiotemporal Transformers for weather forecasting across Algeria.</p>
+<p>I'm currently focused on becoming a stronger AI/ML engineer by building practical systems, understanding the infrastructure behind them, and documenting what I learn along the way.</p>
+<blockquote class="pull"><p>I believe a model should earn its complexity through evidence, not assumptions.</p></blockquote>
 </div>
+<p class="loc rv">Based in Biskra, Algeria.</p>
 </div></section>
 <section id="experience"><div class="wrap">
 <h2 class="rv">Experience</h2>
 <ol class="tl"><li class="rv"><span class="when">Jun 2025 – Jul 2026</span><div><h3>Data Scientist</h3><p class="org">Direction des Risques (Risk Department), Société Générale Algérie</p><p>Power BI risk dashboards used daily by 20+ retail and corporate analysts. Automated monthly and quarterly control checks, saving about 1 week per reporting cycle.</p></div></li><li class="rv"><span class="when">Feb – Jun 2025</span><div><h3>Data Science Intern</h3><p class="org">Risk Department, Société Générale Algérie</p><p>Joined after winning the Hack4Future hackathon; dashboard updates and modelling.</p></div></li><li class="rv"><span class="when">2022 – 2025</span><div><h3>Master + State Engineer, Statistics and Data Science</h3><p class="org">ENSSEA, École Nationale Supérieure de Statistique et d'Économie Appliquée, Koléa</p><p>Master's thesis mark 17/20.</p></div></li><li class="rv"><span class="when">Nov 2024</span><div><h3>Hack4Future, 1st place</h3><p class="org">Hackathon</p><p>Won among 6 teams as the team's data scientist.</p></div></li></ol>
 </div></section>
-<section id="about"><div class="wrap">
-<h2 class="rv">About</h2>
-<p class="bio rv">I hold a statistics and data-science engineering degree from ENSSEA, where my master's thesis (mark 17/20) was a spatiotemporal Transformer forecasting temperature and rain at 48 locations across Algeria (thesis report; public rebuild at 12 locations). Since then I have been building ML and LLM projects locally, each one compared against a simple baseline and reported as the numbers come out.</p>
-<p class="loc rv">Based in Biskra, Algeria.</p>
+<section id="projects"><div class="wrap">
+<h2 class="rv">Projects</h2>
+<p class="sec-sub rv">Each ML project README covers the problem, data, method, results and limits.</p>
+<h3 class="grp">Forecasting &amp; time series</h3>
+<div class="grid">
+<article class="card rv">
+<h3>weather-spatiotemporal-forecast</h3>
+<p><strong>Forecasts temperature in Algerian cities the model never saw in training.</strong></p>
+<p>Public rebuild of my thesis at 12 locations. 1-hour MAE <strong>0.502 °C</strong> vs 0.728 °C for persistence. At 24 hours it does not beat persistence, and the README shows it.</p>
+<ul class="tags" aria-label="Stack"><li>PyTorch</li><li>LightGBM</li><li>pandas</li><li>NASA POWER</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/weather-spatiotemporal-forecast">View repository &rarr;</a>
+</article>
+<article class="card rv">
+<h3>energy-demand-forecasting</h3>
+<p><strong>Day-ahead demand forecast for the Belgian power grid.</strong></p>
+<p>LightGBM MAE <strong>327 MW</strong> vs 388 MW seasonal naive and 500 MW SARIMA, over a 4-fold rolling backtest.</p>
+<ul class="tags" aria-label="Stack"><li>LightGBM</li><li>statsmodels</li><li>pandas</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/energy-demand-forecasting">View repository &rarr;</a>
+</article>
+</div>
+<h3 class="grp">ML &amp; statistics</h3>
+<div class="grid">
+<article class="card rv">
+<h3>fraud-detection-cost-threshold</h3>
+<p><strong>Fraud classifier whose decision threshold is set by what errors cost, not by 0.5.</strong></p>
+<p>Test PR-AUC <strong>0.800</strong> (95% CI 0.690 to 0.868) on 75 frauds.</p>
+<ul class="tags" aria-label="Stack"><li>LightGBM</li><li>scikit-learn</li><li>pandas</li><li>SHAP</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/fraud-detection-cost-threshold">View repository &rarr;</a>
+</article>
+<article class="card rv">
+<h3>ab-test-analysis-r</h3>
+<p><strong>An A/B test analysis that checks the experiment before trusting the lift.</strong></p>
+<p><strong>+0.77 pp</strong> conversion (95% CI +0.60 to +0.94), but the sample-ratio check found a 96/4 split and the planned split is not documented, so the lift needs confirming first.</p>
+<ul class="tags" aria-label="Stack"><li>R</li><li>renv</li><li>testthat</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/ab-test-analysis-r">View repository &rarr;</a>
+</article>
+</div>
+<h3 class="grp">NLP, LLM &amp; local AI</h3>
+<div class="grid">
+<article class="card rv">
+<h3>arabic-english-text-classification-hf</h3>
+<p><strong>Sentiment on Arabic tweets, with errors broken down by dialect marker.</strong></p>
+<p>Fine-tuned XLM-RoBERTa macro-F1 <strong>0.932</strong> vs 0.924 for a TF-IDF baseline.</p>
+<ul class="tags" aria-label="Stack"><li>PyTorch</li><li>Transformers</li><li>scikit-learn</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/arabic-english-text-classification-hf">View repository &rarr;</a>
+</article>
+<article class="card rv">
+<h3>rag-local-docs-ollama</h3>
+<p><strong>Local RAG over Kubernetes docs, built evaluation-first.</strong></p>
+<p>Retrieval hit@5 <strong>0.944</strong> on a 60-question golden set over 34 doc pages.</p>
+<ul class="tags" aria-label="Stack"><li>Ollama</li><li>runs fully offline</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/rag-local-docs-ollama">View repository &rarr;</a>
+</article>
+<article class="card rv">
+<h3>llm-eval-harness</h3>
+<p><strong>Compares local LLMs with confidence intervals and fails CI on a regression.</strong></p>
+<p>qwen3:14b vs gpt-oss:20b: quality a tie at n = 60, speed <strong>91.7 vs 54.6 tokens/s</strong>. Judge agreement kappa 0.71 (CI 0.00 to 1.00) against reference labels, not human labels.</p>
+<ul class="tags" aria-label="Stack"><li>Python</li><li>Ollama</li><li>pytest</li><li>GitHub Actions</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/llm-eval-harness">View repository &rarr;</a>
+</article>
+</div>
+<h3 class="grp">MLOps &amp; serving</h3>
+<div class="grid">
+<article class="card rv">
+<h3>ml-model-serving-mlops</h3>
+<p><strong>A fraud model tracked and registered with MLflow, with a FastAPI app around it.</strong></p>
+<p>PR-AUC <strong>0.512</strong> on a time split. Docker image built in CI; not deployed yet. v1, work in progress.</p>
+<ul class="tags" aria-label="Stack"><li>MLflow</li><li>FastAPI</li><li>Docker</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/ml-model-serving-mlops">View repository &rarr;</a>
+</article>
+<article class="card rv">
+<h3>llm-inference-gateway</h3>
+<p><strong>Puts a local Ollama server behind a real API: keys, rate limits, streaming.</strong></p>
+<p>SSE streaming and JSON logs, <strong>16 tests</strong>, Docker image built in CI.</p>
+<ul class="tags" aria-label="Stack"><li>FastAPI</li><li>Docker</li><li>GitHub Actions</li></ul>
+<a class="repo" href="https://github.com/Brahimi-Hachem/llm-inference-gateway">View repository &rarr;</a>
+</article>
+</div>
+<h3 class="grp">Other</h3>
+<div class="grid">
+<article class="card rv">
+<h3>HabitTracker</h3>
+<p>An offline-first habit tracker and planner (installable PWA) with optional Supabase sync.</p>
+<a class="repo" href="https://github.com/Brahimi-Hachem/HabitTracker">View repository &rarr;</a>
+<a class="repo" href="https://brahimi-hachem.github.io/HabitTracker/">Live demo &rarr;</a>
+</article>
+<article class="card rv">
+<h3>notekeeper-api</h3>
+<p>A notes backend with JWT auth, user-scoped notes and Alembic migrations (FastAPI, PostgreSQL).</p>
+<a class="repo" href="https://github.com/Brahimi-Hachem/notekeeper-api">View repository &rarr;</a>
+</article>
+</div>
 </div></section>
 </main>
 <footer><div class="wrap">
